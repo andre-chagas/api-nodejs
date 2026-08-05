@@ -1,0 +1,42 @@
+## Requisitos 
+
+* Node.js ou superior - Conferir a versão: node -v
+
+## Sequência para criar o projeto
+
+Criar o arquivo package.
+```
+npm init
+```
+
+Instalar o Express para gerenciar as requisições, rotas e URLs, entre outras funcionalidades
+```
+npm install express
+```
+
+Instalar os pacotes para suporte ao Typescript
+```
+npm i --save-dev @types/express
+npm i --save-dev @types/node
+```
+
+Instalar o compilador projeto Typescript e reiniciar o projeto quando o arquivo é modificado
+```
+npm i --save-dev ts-node
+```
+
+Gerar o arquivo de configuração para o Typescript
+```
+npx tsc --init
+```
+
+Compilar o arquivo Typescript
+```
+npx tsc
+```
+
+
+Executar o arquivo gerado com Node.js
+```
+node dist/index.ts
+```
