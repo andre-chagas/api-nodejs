@@ -1,10 +1,14 @@
 {
   "name": "celke_api_node",
   "version": "1.0.0",
-  "type": "commonjs",
+  "type": "module",
   "description": "* Node.js ou superior - Conferir a versão: node -v",
   "main": "index.js",
   "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "build-and-run": "npm run build && npm run start",
+    "dev": "nodemon",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
