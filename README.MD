@@ -35,13 +35,22 @@ Compilar o arquivo Typescript
 npx tsc
 ```
 
+Executar o arquivo gerado com Node.js.
+```
+node dist/index.js
+```
 
 Instalar a depedência de forma global, "-g" significa globalmente. Executar o comando através do prompt comando, executar somente se nunca instalou a depêndencia na máquina. Após instalar, reinicie o 
 ```
 npm install -g nodemon
 ```
 
-compilar o arquivo Typescript. Executar o arquivo gerado.
+Instalar a depedência para rodar processo simultaneamente.
 ```
-npm run dev
+npm install --save-dev concurrently
+```
+
+compilar o arquivo Typescript com Nodemon. Executar o arquivo gerado.
+```
+npm run start:watch
 ```
