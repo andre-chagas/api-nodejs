@@ -1,12 +1,15 @@
-import express, { Request, Response } from "express";
+// Importar a biblioteca Express
+import express from "express";
 
 // Criar a aplicação Express
 const app = express();
 
-// Criar a rota GET principal
-app.get("/", (req: Request, res: Response) => {
-  res.send("Ben-vindo");
-});
+// Incluir as Controllers
+import login from "./controllers/login";
+
+// Criar as rotas
+app.use('/', login);
+
 
 // Iniciar o servidor na porta 8080
 app.listen(8080, () => {

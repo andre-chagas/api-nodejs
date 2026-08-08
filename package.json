@@ -1,10 +1,14 @@
 {
   "name": "celke_api_node",
   "version": "1.0.0",
-  "type": "commonjs",
+  "type": "module",
   "description": "* Node.js ou superior - Conferir a versão: node -v",
   "main": "index.js",
   "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "watch": "tsc --watch",
+    "start:watch": " concurrently \"npm run watch\" \"node --watch dist/index.js\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
@@ -15,6 +19,7 @@
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.1.2",
+    "concurrently": "^10.0.4",
     "ts-node": "^10.9.2"
   }
 }
