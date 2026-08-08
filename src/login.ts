@@ -2,10 +2,13 @@
 import express, { type Request, type Response } from "express";
 
 // Criar a aplicação Express
-const app = express();
+const router = express.Router();
 
 
 // Criar a rota GET principal
-app.get("/", (req: Request, res: Response) => {
-  res.send("Bem-vindo!");
+router.get("/", (req: Request, res: Response) => {
+  res.send("Bem-vindo1!");
 });
+
+// Exportar o router para ser usado em outros arquivos
+export default router;
