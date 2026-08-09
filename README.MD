@@ -54,3 +54,8 @@ compilar o arquivo Typescript com Nodemon. Executar o arquivo gerado.
 ```
 npm run start:watch
 ```
+
+Iniciar o MySQL instalado no sistema operacional com PowerShell.
+```
+net start mysql80
+```
