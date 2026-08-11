@@ -2,7 +2,7 @@
 import express, { type Request, type Response } from "express";
 
 // Importar a conexão com o banco de dados
-import { AppDataSource } from "./data-source.js";
+import { AppDataSource } from "../data-source.js";
 
 // Criar a aplicação Express
 const router = express.Router();
