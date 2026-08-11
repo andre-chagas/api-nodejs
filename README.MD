@@ -83,6 +83,16 @@ Instalar o drive do banco de dados MySQL.
 npm install mysql2 --save
 ```
 
+Manipular variáveis de ambiente.
+```
+npm install dotenv --save
+```
+
+Instalar os tipos de Typescript
+```
+npm install --save-dev @types/dotenv
+``` 
+
 ## Como enviar e baixar os arquivos do GitHub
 
 Baixar os arquivos do Git.
