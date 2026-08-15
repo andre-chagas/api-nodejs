@@ -93,6 +93,14 @@ Instalar os tipos de Typescript
 npm install --save-dev @types/dotenv
 ``` 
 
+```
+npx typeorm migration:create src/migration/<nome-da-migrations>
+```
+
+```
+npx typeorm migration:create src/migration/CreateSituationsTable
+```
+
 ## Como enviar e baixar os arquivos do GitHub
 
 Baixar os arquivos do Git.

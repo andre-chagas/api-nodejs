@@ -42,6 +42,9 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
+    "experimentalDecorators": true,
+    "resolveJsonModule": true,
+    
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules"]
